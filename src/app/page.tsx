@@ -17,6 +17,7 @@ const initialPhotoUrl =
 
 const userData = {
   name: 'Sreeja',
+  rollNo: '24x31a05u1',
   address: 'Vijayawada, India',
   email: 'sreeja.dev@example.com',
   linkedin: 'https://linkedin.com/in/sreeja-dev',
@@ -79,7 +80,7 @@ export default function Home() {
             </CardContent>
           </Card>
 
-          <AboutCard />
+          <AboutCard name={userData.name} rollNo={userData.rollNo} />
 
           <PhotoGenerator onPhotoGenerated={setPhotoUrl} />
 
