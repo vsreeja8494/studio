@@ -8,6 +8,7 @@ import SkillsCard from '@/components/skills-card';
 import { Card, CardContent } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import placeholderImage from '@/lib/placeholder-images.json';
+import AboutCard from '@/components/about-card';
 
 const initialPhotoUrl =
   placeholderImage.placeholderImages.find(
@@ -77,6 +78,8 @@ export default function Home() {
               </div>
             </CardContent>
           </Card>
+
+          <AboutCard />
 
           <PhotoGenerator onPhotoGenerated={setPhotoUrl} />
 
