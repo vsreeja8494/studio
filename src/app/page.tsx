@@ -15,11 +15,11 @@ const initialPhotoUrl =
   )?.imageUrl ?? 'https://picsum.photos/seed/radfolio-user/400/400';
 
 const userData = {
-  name: 'Chaitanya',
+  name: 'Sreeja',
   address: 'Vijayawada, India',
-  email: 'chaitanya.dev@example.com',
-  linkedin: 'https://linkedin.com/in/chaitanya-dev',
-  github: 'https://github.com/chaitanya-dev',
+  email: 'sreeja.dev@example.com',
+  linkedin: 'https://linkedin.com/in/sreeja-dev',
+  github: 'https://github.com/sreeja-dev',
 };
 
 export default function Home() {
