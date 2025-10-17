@@ -43,7 +43,7 @@ export default function Home() {
                   {name}
                 </h1>
                 <p className="text-lg text-muted-foreground mt-2">
-                  Computer Science Engineering Fresher
+                  Computer Science Engineering 2nd Year B.Tech
                 </p>
                 <div className="mt-4 flex items-center justify-center md:justify-start gap-4 text-muted-foreground">
                   <MapPin className="w-5 h-5" />
