@@ -8,7 +8,7 @@ interface AboutCardProps {
 
 export default function AboutCard({ name, rollNo }: AboutCardProps) {
   return (
-    <Card className="shadow-lg border-2 border-primary/10">
+    <Card className="shadow-lg border-2 border-primary">
       <CardHeader>
         <CardTitle className="font-headline flex items-center gap-2">
           <UserCircle className="w-6 h-6 text-primary" />
