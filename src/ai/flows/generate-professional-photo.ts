@@ -86,7 +86,7 @@ const generateProfessionalPhotoFlow = ai.defineFlow(
       model: 'googleai/gemini-2.5-flash-image-preview',
       prompt: [
         {media: {url: input.photoDataUri}},
-        {text: `generate a professional-quality photograph of this person with ${colorAnalysis} in a professional way.`},
+        {text: `generate a photograph of this person in a graduation gown and cap, in a professional style.`},
       ],
       config: {
         responseModalities: ['TEXT', 'IMAGE'], // MUST provide both TEXT and IMAGE, IMAGE only won't work
